@@ -23,6 +23,7 @@ https://www.raspberrypi.org/downloads/
 * sudo airodump-ng wlan0mon
 
 ## Wiring
+Connect the door sensor between pin#06 and pin#16
 ![Connect the door sensor between pin#06 and pin#16](http://www.element14.com/community/servlet/JiveServlet/previewBody/73950-102-4-309126/GPIO_Pi2.png)
 
-Connect the door sensor between pin#06 and pin#16
+
