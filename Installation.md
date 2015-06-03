@@ -21,3 +21,6 @@ https://www.raspberrypi.org/downloads/
 
 * sudo airmon-ng start wlan0
 * sudo airodump-ng wlan0mon
+
+## Wiring
+
