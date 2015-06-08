@@ -8,6 +8,7 @@ https://www.raspberrypi.org/downloads/
 * sudo apt-get -y install libssl-dev
 * sudo apt-get -y install iw
 * sudo apt-get -y install ethtool
+* sudo apt-get -y install git
 * cd
 * git clone git://git.drogon.net/wiringPi
 * cd wiringPi
