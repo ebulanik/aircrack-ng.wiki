@@ -3,6 +3,7 @@ https://www.raspberrypi.org/downloads/
 
 ## Install packages
 
+* sudo apt-get -y update
 * sudo apt-get -y install libnl-genl-3-dev
 * sudo apt-get -y install libssl-dev
 * sudo apt-get -y install iw
