@@ -16,8 +16,8 @@ https://www.raspberrypi.org/downloads/
 * cd
 * git clone https://github.com/ebulanik/aircrack-ng.git
 * cd aircrack-ng
-* make
-* make install
+* sudo make
+* sudo make install
 * sudo airodump-ng-oui-update
 
 ## Run
